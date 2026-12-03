@@ -88,8 +88,8 @@ npm run dev
 
 ## 📬 Connect With Me
 
-- **GitHub:** https://github.com/YOUR-USERNAME
-- **LinkedIn:** Add your LinkedIn profile
+- **GitHub:** https://github.com/NipanePiyush
+- **LinkedIn:** https://www.linkedin.com/in/piyush-nipane-26b401332/
 - **Portfolio:** Add your deployed portfolio URL
 
 ---
