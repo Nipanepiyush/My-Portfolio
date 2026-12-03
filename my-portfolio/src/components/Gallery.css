@@ -1,0 +1,706 @@
+/* ======================================================
+   GALLERY SECTION
+====================================================== */
+
+.gallery-section {
+  position: relative;
+  overflow: hidden;
+  padding: 40px 0;
+  background: transparent;
+}
+
+/* ======================================================
+   WRAPPER
+====================================================== */
+
+.gallery-wrapper {
+  position: relative;
+  z-index: 2;
+  max-width: 1500px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* ======================================================
+   MAIN
+====================================================== */
+
+.gallery-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+}
+
+/* ======================================================
+   BUTTONS
+====================================================== */
+
+.gallery-btn {
+  position: relative;
+  overflow: hidden;
+
+  width: 58px;
+  height: 58px;
+
+  border-radius: 50%;
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: #F5F1E8;
+
+  border: 1px solid rgba(255,255,255,.08);
+
+  background: rgba(255,255,255,.05);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  transition:
+    transform .35s,
+    background .35s,
+    border-color .35s,
+    box-shadow .35s;
+}
+
+/* Hover */
+
+.gallery-btn:hover{
+
+  transform:translateY(-5px) scale(1.08);
+
+  border-color:rgba(203,185,143,.55);
+
+  background:rgba(203,185,143,.12);
+
+  box-shadow:
+  0 15px 40px rgba(203,185,143,.18);
+
+}
+
+/* Shine */
+
+.gallery-btn::before{
+
+content:"";
+
+position:absolute;
+
+left:-120%;
+top:0;
+
+width:100%;
+height:100%;
+
+background:linear-gradient(
+90deg,
+transparent,
+rgba(255,255,255,.30),
+transparent
+);
+
+transition:.8s;
+
+}
+
+.gallery-btn:hover::before{
+
+left:130%;
+
+}
+
+/* ======================================================
+   GLASS CONTAINER
+====================================================== */
+
+.glass-container{
+
+position:relative;
+
+width:1150px;
+height:470px;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+overflow:visible;
+
+animation:galleryFloat 8s ease-in-out infinite;
+
+}
+
+/* Floating */
+
+@keyframes galleryFloat{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ======================================================
+   GLASS CARD
+====================================================== */
+
+.glass{
+
+position:absolute;
+
+width:290px;
+height:400px;
+
+overflow:hidden;
+
+border-radius:28px;
+
+cursor:pointer;
+
+transform-style:preserve-3d;
+
+background:rgba(255,255,255,.05);
+
+border:1px solid rgba(255,255,255,.08);
+
+backdrop-filter:blur(22px);
+-webkit-backdrop-filter:blur(22px);
+
+box-shadow:
+0 20px 45px rgba(0,0,0,.35);
+
+transition:
+
+transform .45s ease,
+
+box-shadow .45s ease,
+
+border-color .45s ease,
+
+background .45s ease;
+
+animation:shadowFloat 6s ease-in-out infinite;
+
+}
+/* ======================================================
+   GLASS HOVER
+====================================================== */
+
+.glass:hover {
+
+  transform:
+    translateY(-18px)
+    scale(1.08)
+    rotateX(8deg);
+
+  border-color: rgba(203,185,143,.55);
+
+  background: rgba(255,255,255,.07);
+
+  box-shadow:
+    0 35px 80px rgba(203,185,143,.22),
+    0 0 50px rgba(213,210,192,.10);
+
+  z-index: 50 !important;
+}
+
+/* ======================================================
+   PREMIUM BORDER
+====================================================== */
+
+.glass::after {
+
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  border-radius: inherit;
+
+  padding: 1px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(245,241,232,.75),
+    transparent,
+    rgba(203,185,143,.75)
+  );
+
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+
+  opacity: 0;
+
+  transition: .45s;
+}
+
+.glass:hover::after {
+
+  opacity: 1;
+
+}
+
+/* ======================================================
+   IMAGE
+====================================================== */
+
+.glass-image {
+
+  position: absolute;
+
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition:
+    transform 1.2s cubic-bezier(.22,1,.36,1),
+    filter 1.2s;
+
+}
+
+.glass:hover .glass-image {
+
+  transform: scale(1.12);
+
+  filter:
+    brightness(1.05)
+    contrast(1.08)
+    saturate(1.05);
+
+}
+
+/* ======================================================
+   OVERLAY
+====================================================== */
+
+.glass-overlay {
+
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,.92),
+    rgba(0,0,0,.38),
+    transparent
+  );
+
+}
+
+/* ======================================================
+   ICON
+====================================================== */
+
+.glass-icon {
+
+  position: absolute;
+
+  top: 22px;
+  left: 22px;
+
+  width: 60px;
+  height: 60px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+
+  color: #F5F1E8;
+
+  background: rgba(255,255,255,.08);
+
+  border: 1px solid rgba(255,255,255,.12);
+
+  backdrop-filter: blur(15px);
+
+  transition: .6s;
+
+}
+
+.glass:hover .glass-icon {
+
+  transform:
+    rotate(360deg)
+    scale(1.12);
+
+  background: rgba(203,185,143,.18);
+
+  border-color: rgba(203,185,143,.35);
+
+  color: #F5F1E8;
+
+}
+
+/* ======================================================
+   CONTENT
+====================================================== */
+
+.glass-content {
+
+  position: absolute;
+
+  left: 0;
+  bottom: 0;
+
+  width: 100%;
+
+  padding: 24px;
+
+  background: rgba(0,0,0,.35);
+
+  backdrop-filter: blur(18px);
+
+}
+
+.glass-content h3 {
+
+  color: #F5F1E8;
+
+  font-size: 26px;
+
+  font-weight: 700;
+
+  margin-bottom: 8px;
+
+}
+
+.glass-content p {
+
+  color: #B7B1A5;
+
+  font-size: 15px;
+
+  letter-spacing: .4px;
+
+  line-height: 1.6;
+
+}
+
+/* ======================================================
+   LUXURY GLOW
+====================================================== */
+
+.glass::before {
+
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  opacity: 0;
+
+  transition: .45s;
+
+  background: radial-gradient(
+
+    circle at center,
+
+    rgba(203,185,143,.18),
+
+    transparent 70%
+
+  );
+
+}
+
+.glass:hover::before {
+
+  opacity: 1;
+
+}/* ======================================================
+   SHINE EFFECT
+====================================================== */
+
+.glass-shine{
+
+position:absolute;
+
+top:-180%;
+left:-60%;
+
+width:70%;
+height:280%;
+
+transform:rotate(25deg);
+
+background:linear-gradient(
+90deg,
+transparent,
+rgba(245,241,232,.35),
+transparent
+);
+
+pointer-events:none;
+
+transition:left .9s ease;
+
+}
+
+.glass:hover .glass-shine{
+
+left:170%;
+
+}
+
+/* ======================================================
+   SHADOW FLOAT
+====================================================== */
+
+@keyframes shadowFloat{
+
+0%{
+
+box-shadow:
+0 20px 45px rgba(0,0,0,.35);
+
+}
+
+50%{
+
+box-shadow:
+0 35px 75px rgba(0,0,0,.55),
+0 0 30px rgba(203,185,143,.08);
+
+}
+
+100%{
+
+box-shadow:
+0 20px 45px rgba(0,0,0,.35);
+
+}
+
+}
+
+/* ======================================================
+   PREMIUM GLOW
+====================================================== */
+
+.gallery-section::before{
+
+content:"";
+
+position:absolute;
+
+left:50%;
+top:50%;
+
+width:650px;
+height:650px;
+
+transform:translate(-50%,-50%);
+
+border-radius:50%;
+
+background:
+radial-gradient(
+circle,
+rgba(203,185,143,.10),
+transparent 70%
+);
+
+filter:blur(120px);
+
+pointer-events:none;
+
+z-index:0;
+
+}
+
+.gallery-section::after{
+
+content:"";
+
+position:absolute;
+
+right:-250px;
+top:-120px;
+
+width:500px;
+height:500px;
+
+border-radius:50%;
+
+background:
+radial-gradient(
+circle,
+rgba(245,241,232,.05),
+transparent 70%
+);
+
+filter:blur(120px);
+
+pointer-events:none;
+
+}
+
+/* ======================================================
+   PREMIUM TRANSITIONS
+====================================================== */
+
+.gallery-btn,
+.glass,
+.glass-image,
+.glass-icon,
+.glass-content{
+
+transition:
+all .45s cubic-bezier(.22,1,.36,1);
+
+}
+
+/* ======================================================
+   RESPONSIVE
+====================================================== */
+
+@media (max-width:992px){
+
+.glass-container{
+
+width:100%;
+height:430px;
+
+}
+
+.glass{
+
+width:240px;
+height:330px;
+
+}
+
+.glass-content h3{
+
+font-size:22px;
+
+}
+
+}
+
+@media (max-width:768px){
+
+.gallery-main{
+
+flex-direction:column;
+
+gap:22px;
+
+}
+
+.gallery-btn{
+
+width:50px;
+height:50px;
+
+}
+
+.glass{
+
+width:220px;
+height:310px;
+
+}
+
+.glass-content{
+
+padding:18px;
+
+}
+
+.glass-content h3{
+
+font-size:20px;
+
+}
+
+.glass-content p{
+
+font-size:14px;
+
+}
+
+}
+
+@media (max-width:600px){
+
+.glass-container{
+
+height:390px;
+
+}
+
+.glass{
+
+width:82%;
+max-width:280px;
+height:360px;
+
+}
+
+.gallery-btn{
+
+width:48px;
+height:48px;
+
+}
+
+}
+
+/* ======================================================
+   PREMIUM SCROLLBAR (OPTIONAL)
+====================================================== */
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#05070D;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#CBB98F55;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#CBB98F;
+
+}
