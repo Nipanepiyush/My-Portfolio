@@ -6,8 +6,6 @@ import {
   Trophy,
   Cpu,
   Code2,
-  Users,
-  Award,
 } from "lucide-react";
 
 import "./Gallery.css";
@@ -20,42 +18,44 @@ import img2 from "../assets/gallery/img2.jpg";
 import img3 from "../assets/gallery/img3.jpg";
 import img4 from "../assets/gallery/img4.jpg";
 import img5 from "../assets/gallery/img5.jpg";
+import img6 from "../assets/gallery/img6.jpg";
 
 const gallery = [
   {
-    id: 1,
     image: img1,
-    title: "Record Event",
-    subtitle: "India Book of Records",
+    title: "Hackathon",
+    subtitle: "National Winner",
     icon: Trophy,
   },
   {
-    id: 2,
     image: img2,
-    title: "Hackathon",
-    subtitle: "Graphic Era TBI",
-    icon: Code2,
-  },
-  {
-    id: 3,
-    image: img3,
-    title: "E-THON",
-    subtitle: "Team Moments",
-    icon: Users,
-  },
-  {
-    id: 4,
-    image: img4,
-    title: "Incubation",
-    subtitle: "Mentorship & Pitch",
+    title: "Railway AI",
+    subtitle: "Innovation",
     icon: Cpu,
   },
   {
-    id: 5,
+    image: img3,
+    title: "AR / VR",
+    subtitle: "Development",
+    icon: Code2,
+  },
+  {
+    image: img4,
+    title: "React Projects",
+    subtitle: "Frontend",
+    icon: Code2,
+  },
+  {
     image: img5,
-    title: "Achievement",
-    subtitle: "National Student Day",
-    icon: Award,
+    title: "Full Stack",
+    subtitle: "Engineering",
+    icon: Cpu,
+  },
+  {
+    image: img6,
+    title: "Leadership",
+    subtitle: "Team Work",
+    icon: Trophy,
   },
 ];
 
@@ -255,7 +255,7 @@ export default function Gallery() {
                 return (
 
                   <motion.div
-                    key={`${item.id}-${current}`}
+                    key={`${item.title}-${current}`}
                     className="glass"
 
                     initial={{
