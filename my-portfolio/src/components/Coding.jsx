@@ -1,3 +1,5 @@
+import GitHubContributions from "./GitHubContributions";
+
 const Coding = () => {
   return (
     <section
@@ -45,72 +47,15 @@ const Coding = () => {
           continuous learning journey as a software engineer.
         </p>
 
+        {/* GitHub Contribution Chart */}
+
+        <div className="mt-16">
+          <GitHubContributions />
+        </div>
+
         {/* Bento Layout */}
 
-        <div className="mt-20 grid gap-7 lg:grid-cols-5">
-
-          {/* HackerRank */}
-
-          <div
-            className="
-            lg:col-span-3
-            rounded-[32px]
-            border
-            border-white/10
-            bg-white/5
-            p-10
-            backdrop-blur-xl
-            transition-all
-            duration-500
-            hover:-translate-y-2
-            hover:border-[#CBB98F]/50
-            hover:shadow-[0_0_40px_rgba(203,185,143,.15)]
-          "
-          >
-            <div className="flex items-center justify-between">
-
-              <div>
-
-                <p className="text-sm uppercase tracking-[3px] text-[#CBB98F]">
-                  Featured Profile
-                </p>
-
-                <h3 className="mt-4 text-4xl font-bold text-white">
-                  HackerRank
-                </h3>
-
-              </div>
-
-              <a
-                href="https://www.hackerrank.com/profile/Nipanepiyush"
-                target="_blank"
-                rel="noreferrer"
-                className="rounded-full border border-[#CBB98F]/25 px-5 py-2 text-sm text-[#CBB98F] transition-all duration-300 hover:bg-[#CBB98F]/10 hover:border-[#CBB98F]/50"
-              >
-                Visit ↗
-              </a>
-
-            </div>
-
-            <div className="mt-14">
-
-              <h1 className="text-7xl font-black text-transparent bg-gradient-to-r from-[#F8F4E6] via-[#DDD5C0] to-[#CBB98F] bg-clip-text">
-                ★★★★★
-              </h1>
-
-              <p className="mt-6 text-xl text-white">
-                5 Star Java Programmer
-              </p>
-
-              <p className="mt-3 max-w-lg text-gray-400 leading-7">
-                Strong foundation in Java programming, problem solving
-                and algorithmic thinking with consistent practice on
-                HackerRank.
-              </p>
-
-            </div>
-
-          </div>
+        <div className="mt-7 grid gap-7 lg:grid-cols-5">
 
           {/* GitHub */}
 
@@ -191,6 +136,69 @@ const Coding = () => {
             >
               Explore GitHub ↗
             </a>
+
+          </div>
+
+          {/* HackerRank */}
+
+          <div
+            className="
+            lg:col-span-3
+            rounded-[32px]
+            border
+            border-white/10
+            bg-white/5
+            p-10
+            backdrop-blur-xl
+            transition-all
+            duration-500
+            hover:-translate-y-2
+            hover:border-[#CBB98F]/50
+            hover:shadow-[0_0_40px_rgba(203,185,143,.15)]
+          "
+          >
+            <div className="flex items-center justify-between">
+
+              <div>
+
+                <p className="text-sm uppercase tracking-[3px] text-[#CBB98F]">
+                  Featured Profile
+                </p>
+
+                <h3 className="mt-4 text-4xl font-bold text-white">
+                  HackerRank
+                </h3>
+
+              </div>
+
+              <a
+                href="https://www.hackerrank.com/profile/Nipanepiyush"
+                target="_blank"
+                rel="noreferrer"
+                className="rounded-full border border-[#CBB98F]/25 px-5 py-2 text-sm text-[#CBB98F] transition-all duration-300 hover:bg-[#CBB98F]/10 hover:border-[#CBB98F]/50"
+              >
+                Visit ↗
+              </a>
+
+            </div>
+
+            <div className="mt-14">
+
+              <h1 className="text-7xl font-black text-transparent bg-gradient-to-r from-[#F8F4E6] via-[#DDD5C0] to-[#CBB98F] bg-clip-text">
+                ★★★★★
+              </h1>
+
+              <p className="mt-6 text-xl text-white">
+                5 Star Java Programmer
+              </p>
+
+              <p className="mt-3 max-w-lg text-gray-400 leading-7">
+                Strong foundation in Java programming, problem solving
+                and algorithmic thinking with consistent practice on
+                HackerRank.
+              </p>
+
+            </div>
 
           </div>
 

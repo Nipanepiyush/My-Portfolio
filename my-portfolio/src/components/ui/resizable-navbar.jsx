@@ -71,7 +71,7 @@ export const NavBody = ({
         minWidth: "800px",
       }}
   className={cn(
-  "relative z-[60] mx-auto hidden w-full max-w-7xl items-center justify-between rounded-full bg-transparent px-8 py-4 lg:flex text-white",
+  "relative z-[60] mx-auto hidden w-full max-w-5xl items-center justify-between rounded-full bg-transparent px-6 py-4 lg:flex text-white",
   visible && "bg-black/20 backdrop-blur-xl border border-white/10",
   className
 )}>

@@ -29,14 +29,6 @@ export function NavbarDemo() {
       name: "Projects",
       link: "#projects",
     },
-    {
-      name: "Coding",
-      link: "#coding",
-    },
-    {
-      name: "Contact",
-      link: "#contact",
-    },
   ];
 
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -48,7 +40,7 @@ export function NavbarDemo() {
         <NavBody>
           <NavbarLogo />
           <NavItems items={navItems} />
-          <div className="flex items-center gap-8">
+          <div className="flex items-center gap-5">
             <span
               className="
       relative

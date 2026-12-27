@@ -51,7 +51,7 @@ const About = () => {
                 fontSize: "48px",
               }}
             >
-              AR/VR & Full Stack Developer
+              AR/VR & Java Full Stack Developer
             </span>
 
             <span className="text-white">
