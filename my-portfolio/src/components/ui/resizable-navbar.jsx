@@ -91,14 +91,14 @@ const [hovered, setHovered] = useState(0);
     <motion.div
   onMouseLeave={() => setHovered(0)}
       className={cn(
-        "absolute inset-0 hidden flex-1 flex-row items-center justify-center space-x-2 text-sm font-medium text-zinc-600 transition duration-200 hover:text-zinc-800 lg:flex lg:space-x-2",
+        "relative hidden flex-1 flex-row items-center justify-center space-x-2 text-sm font-medium text-zinc-600 transition duration-200 hover:text-zinc-800 lg:flex lg:space-x-2",
         className
       )}>
       {items.map((item, idx) => (
         <a
           onMouseEnter={() => setHovered(idx)}
           onClick={onItemClick}
-          className="relative px-4 py-2 text-white"
+          className="relative whitespace-nowrap px-4 py-2 text-white"
           key={`link-${idx}`}
           href={item.link}>
        {hovered === idx && (
@@ -197,7 +197,7 @@ export const NavbarLogo = () => {
   return (
     <a
       href="#"
-      className="relative z-20 mr-4 flex items-center space-x-2 px-2 py-1 text-sm font-normal text-black">
+      className="relative z-20 mr-4 flex shrink-0 items-center space-x-2 whitespace-nowrap px-2 py-1 text-sm font-normal text-black">
       <img
        src={Logo}
         alt="logo"

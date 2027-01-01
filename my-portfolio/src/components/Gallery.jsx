@@ -6,6 +6,8 @@ import {
   Trophy,
   Cpu,
   Code2,
+  Users,
+  Award,
 } from "lucide-react";
 
 import "./Gallery.css";
@@ -17,45 +19,108 @@ import img1 from "../assets/gallery/img1.jpg";
 import img2 from "../assets/gallery/img2.jpg";
 import img3 from "../assets/gallery/img3.jpg";
 import img4 from "../assets/gallery/img4.jpg";
-import img5 from "../assets/gallery/img5.jpg";
 import img6 from "../assets/gallery/img6.jpg";
+import img7 from "../assets/gallery/img7.jpg";
+import img9 from "../assets/gallery/img9.jpg";
+import img10 from "../assets/gallery/img10.jpg";
+import img11 from "../assets/gallery/img11.jpg";
+import img12 from "../assets/gallery/img12.jpg";
+import img13 from "../assets/gallery/img13.jpg";
+import img14 from "../assets/gallery/img14.jpg";
+import img15 from "../assets/gallery/img15.jpg";
+import img16 from "../assets/gallery/img16.jpg";
+import img17 from "../assets/gallery/img17.jpg";
 
 const gallery = [
   {
     image: img1,
-    title: "Hackathon",
-    subtitle: "National Winner",
-    icon: Trophy,
+    title: "Team Outing",
+    subtitle: "Campus Memories",
+    icon: Users,
   },
   {
     image: img2,
-    title: "Railway AI",
-    subtitle: "Innovation",
-    icon: Cpu,
+    title: "NSDC Chapter",
+    subtitle: "Leadership Team",
+    icon: Award,
   },
   {
     image: img3,
-    title: "AR / VR",
-    subtitle: "Development",
+    title: "Workshop",
+    subtitle: "Mentoring & Learning",
     icon: Code2,
   },
   {
     image: img4,
-    title: "React Projects",
-    subtitle: "Frontend",
-    icon: Code2,
-  },
-  {
-    image: img5,
-    title: "Full Stack",
-    subtitle: "Engineering",
+    title: "Presentation",
+    subtitle: "Project Pitch",
     icon: Cpu,
   },
   {
     image: img6,
-    title: "Leadership",
-    subtitle: "Team Work",
+    title: "Record Event",
+    subtitle: "UN-SDG Initiative",
     icon: Trophy,
+  },
+  {
+    image: img7,
+    title: "Team Vibes",
+    subtitle: "Campus Walk",
+    icon: Users,
+  },
+  {
+    image: img9,
+    title: "E-THON",
+    subtitle: "Auditorium Moments",
+    icon: Trophy,
+  },
+  {
+    image: img10,
+    title: "Graphic Era",
+    subtitle: "Hackathon Team",
+    icon: Code2,
+  },
+  {
+    image: img11,
+    title: "Rail Innovation",
+    subtitle: "Model Showcase",
+    icon: Cpu,
+  },
+  {
+    image: img12,
+    title: "Hackathon Desk",
+    subtitle: "Building Together",
+    icon: Code2,
+  },
+  {
+    image: img13,
+    title: "Certification",
+    subtitle: "Achievement Award",
+    icon: Award,
+  },
+  {
+    image: img14,
+    title: "Mentoring Round",
+    subtitle: "Live Evaluation",
+    icon: Users,
+  },
+  {
+    image: img15,
+    title: "IoT Prototype",
+    subtitle: "Hardware Project",
+    icon: Cpu,
+  },
+  {
+    image: img16,
+    title: "CODEHUNT",
+    subtitle: "Fireblaze Hackathon",
+    icon: Trophy,
+  },
+  {
+    image: img17,
+    title: "Friends",
+    subtitle: "Great Memories",
+    icon: Users,
   },
 ];
 
@@ -255,7 +320,7 @@ export default function Gallery() {
                 return (
 
                   <motion.div
-                    key={`${item.title}-${current}`}
+                    key={`${item.image}-${index}-${current}`}
                     className="glass"
 
                     initial={{

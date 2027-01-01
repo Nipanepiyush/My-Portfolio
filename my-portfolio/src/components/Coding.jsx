@@ -1,3 +1,5 @@
+import GitHubStreak from "./GitHubStreak";
+
 const Coding = () => {
   return (
     <section
@@ -195,6 +197,10 @@ const Coding = () => {
           </div>
 
         </div>
+
+        {/* GitHub Streak Box */}
+
+        <GitHubStreak />
 
       </div>
     </section>

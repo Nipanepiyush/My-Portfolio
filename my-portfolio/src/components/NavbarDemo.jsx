@@ -33,10 +33,6 @@ export function NavbarDemo() {
       name: "Coding",
       link: "#coding",
     },
-    {
-      name: "Contact",
-      link: "#contact",
-    },
   ];
 
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -49,23 +45,6 @@ export function NavbarDemo() {
           <NavbarLogo />
           <NavItems items={navItems} />
           <div className="flex items-center gap-8">
-            <span
-              className="
-      relative
-      -translate-y-[2px]
-      cursor-pointer
-      select-none
-      text-white
-      font-medium
-      transition-all
-      duration-300
-      hover:text-gray-300
-      hover:-translate-y-[4px]
-    "
-            >
-              Admin
-            </span>
-
             <NavbarButton href="#contact" variant="primary">Connect Me</NavbarButton>
           </div>
         </NavBody>
@@ -95,13 +74,6 @@ export function NavbarDemo() {
               </a>
             ))}
             <div className="flex w-full flex-col gap-4">
-              <NavbarButton
-                onClick={() => setIsMobileMenuOpen(false)}
-                variant="primary"
-                className="w-full"
-              >
-                Admin
-              </NavbarButton>
               <a href="#contact" onClick={() => setIsMobileMenuOpen(false)}>
                 <NavbarButton variant="primary" className="w-full">
                   Connect Me

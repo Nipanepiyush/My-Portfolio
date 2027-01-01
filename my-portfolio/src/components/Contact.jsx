@@ -201,17 +201,19 @@ const Contact = () => {
             <div className="space-y-6">
 
               <a
-                href="mailto:nipanepiyush@gmail.com"
+                href="mailto:piyushnipane74@gmail.com"
                 className="block text-xl text-[#D5D2C0] transition-all duration-300 hover:text-[#F5F1E8]"
               >
-                nipanepiyush@gmail.com
+                piyushnipane74@gmail.com
               </a>
 
               <a
-                href="tel:+919876543210"
+                href="https://wa.me/917559280605"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="block text-xl text-[#D5D2C0] transition-all duration-300 hover:text-[#F5F1E8]"
               >
-                +91 98765 43210
+                +91 75592 80605
               </a>
 
             </div>
@@ -275,7 +277,7 @@ const Contact = () => {
           <div>
 
             <a
-              href="mailto:nipanepiyush@gmail.com"
+              href="mailto:piyushnipane74@gmail.com"
               className="
               mr-10
               inline-flex
